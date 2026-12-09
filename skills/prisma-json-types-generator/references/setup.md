@@ -4,7 +4,7 @@ Read this when the project does not have `prisma-json-types-generator` set up ye
 
 ## Requirements
 
-`prisma-json-types-generator@6` requires Prisma 7.8 or later, with `prisma` and `@prisma/client` installed. It parses Prisma's output with its own parser, so the project's TypeScript version does not matter at generate time. On older Prisma versions, do not assume this setup works unchanged.
+`prisma-json-types-generator@6` requires Prisma 7.10.1 or later in the 7.x series, with `prisma` and `@prisma/client` installed. It parses Prisma's output with its own parser, so the project's TypeScript version does not matter at generate time. On older Prisma versions, do not assume this setup works unchanged.
 
 TypedSQL column matching also needs [`pg`](https://www.npmjs.com/package/pg), an optional peer dependency. Projects using `@prisma/adapter-pg` already have it.
 
