@@ -30,13 +30,13 @@ export function parseSource(filepath: string, content: string): Program {
 
 function parse(filepath: string, content: string) {
   // Raw transfer reads the AST from Rust memory instead of JSON, 2 to 5 times faster on
-  // large clients. It is experimental and reserves a 6 GiB virtual buffer that restricted
+  // large clients. It reserves a 6 GiB virtual buffer that restricted
   // environments may refuse, so any failure falls back to the JSON path.
   if (rawTransferSupported()) {
     try {
       return parseSync(filepath, content, {
         sourceType: 'module',
-        experimentalRawTransfer: true
+        rawTransfer: true
       } as ParserOptions);
     } catch {}
   }
